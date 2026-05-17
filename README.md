@@ -1,74 +1,49 @@
-# ARES OS: Advanced Research & Evaluation System (v6)
+# 💹 McMoney: Professional Autonomous Trading Machine
 
-ARES OS is a high-accuracy, multi-agent desktop suite designed for complex legal research, strategy drafting, and procedural posture analysis. It bridges a TypeScript-based agentic core (ARES v6) with a modern Python/Tkinter Desktop GUI.
+McMoney is a high-conviction, autonomous trading platform designed for **Hyperliquid** perpetuals. Built with elite quantitative logic (The "Jules" Persona), it navigates crypto markets 24/7 to capture unlimited trend upside while enforcing institutional-grade risk management.
 
-## 🚀 Key Features
+---
 
-*   **ARES Multi-Provider Waterfall**: Intelligent routing across Mistral, Groq (Llama-3.3), Cerebras, Gemini, and xAI. Automatically falls back to the next tier if a provider is down or rate-limited.
-*   **LexMemory Graph**: A persistent, contextual memory system that tracks legal authorities, procedural facts, and strategy nodes in a graph structure.
-*   **Evaluator-Optimizer Loop**: Every draft passes through an ARES Critic that scores accuracy, tone, and relevance, with auto-revision capabilities.
-*   **Multi-Agent Debate**: Specialized mode for MSJ (Summary Judgment) and Appeals where agents "debate" the merits to predict outcomes and identify weaknesses.
-*   **Integrated Toolbelt**: Real-time tools for citation verification (Bluebook), opinion lookup via CourtListener, and subsequent history detection.
-*   **Desktop Research OS**: A tabbed GUI with real-time shadow log visualization, memory tree browsing, and historical conversation management.
+## ⚡ Core Alpha: High-Frequency Microstructure
+Unlike standard retail bots, McMoney uses professional-grade data analysis to ensure every trade has an edge:
 
-## 🏗️ Architecture
+- **Proprietary Quant Logic**: Derived from 20+ years of institutional experience.
+- **Microstructure Awareness**: Real-time **Order Book Imbalance (OBI)** filtering to decode hidden liquidity and avoid bull traps.
+- **Asymmetric Risk**: A pure Chandelier "Ratchet" stop system. We never take profit early; we let the market parabolic runs play out.
+- **Macro Filters**: Strict 200 SMA regime detection to stay out of chop and bear markets.
 
-### 1. The Python GUI (`ares_gui.py`)
-Provides the user interface, manages local conversation history (`.json`), and orchestrates the bridge calls.
-*   **Matter Management**: Track case-specific facts and procedural posture.
-*   **Conversation Browser**: Save and load previous research sessions.
+---
 
-### 2. The TypeScript Bridge (`ares-cli-bridge.ts`)
-A unified entry point that connects the Python environment to the ARES v6 engine.
-*   Handles `generate`, `critic`, `debate`, and `tool_dispatch` actions.
-*   Uses `ts-node` for seamless execution of the ARES library.
+## 🛠️ The Machine Architecture
+The bot operates on a continuous loop, orchestrating intelligence and execution:
 
-### 3. The ARES Core (TS Library)
-The engine residing in `C:\Users\chris\OneDrive\Desktop\ARES`.
-*   **Waterfall**: Logic for provider priority and mapping.
-*   **LexMemory**: The "Bootstrap -> Merge -> Build Context" lifecycle.
+| Module | Function |
+|-----------|-------------|
+| **Execution Engine** | High-speed Hyperliquid integration for Orders & Stops. |
+| **Strategy Core** | Donchian Breakouts + SMA Regime + OBI Microstructure. |
+| **AI Advisor** | GPT-4o / Claude 3 dynamically tuning ATR and Risk live. |
+| **Memory System** | Episodic and Semantic history for continuous learning. |
 
-## 🛠️ Installation
+---
 
-### Prerequisites
-*   **Node.js** (v18+)
-*   **Python** (v3.10+)
-*   **Environment Variables**: An `.env` file in the `ARES` directory containing API keys (GROQ_API_KEY, MISTRAL_API_KEY, etc.).
+## 🚀 One-Click Deployment
+1. **Clone** the repo: `git clone <repo-url>`
+2. **Setup**: `pip install -r requirements.txt`
+3. **Configure**: Fill `.env` with your Hyperliquid and Telegram keys.
+4. **Deploy**: Use `docker-compose up` or push to **Railway**.
+5. **Control**: Use Telegram commands (`/status`, `/pause`) to monitor your machine.
 
-### Setup
-1.  **Clone the Repository**:
-    ```bash
-    git clone [your-repo-link]
-    cd ares-os
-    ```
-2.  **Install Python Dependencies**:
-    ```bash
-    pip install python-dotenv
-    ```
-3.  **Install ARES Dependencies**:
-    ```bash
-    cd [ARES_DIRECTORY_PATH]
-    npm install
-    ```
+---
 
-## 🖥️ Usage
+## 📖 Complete Documentation Index
+Looking for the details? Everything is organized in the [**docs/**](docs/) folder:
 
-Run the Desktop GUI:
-```bash
-python ares_gui.py
-```
+- 🔭 [**System Vision**](docs/VISION.md) — Philosophy and the 'Jules' persona.
+- 🛠️ [**Setup Guide**](docs/GUIDE.md) — Detailed deployment and Telegram instructions.
+- 📈 [**Trading Rules**](docs/TRADING_RULES.md) — Quantitative formulas and OBI logic.
+- 🤖 [**AI Bot Rules**](docs/AGENT_RULES.md) — Planner-Executor loop and Memory architecture.
+- 📜 [**Devlog**](docs/DEVLOG.md) — Historical evolution of the platform.
+- 🚀 [**Roadmap**](docs/VERSIONS.md) — Path to v3.0 institutional status.
 
-### GUI Tabs:
-*   **Matter**: Configure case facts, ARES mode (Lite/Standard/Deep), and system prompts.
-*   **History**: Load previous conversations.
-*   **LexMemory**: Browse the live memory graph of confirmed legal nodes.
-*   **Tools**: Manually run citation verification or lookup tools.
-*   **Logs**: View the "Shadow" JSON logs of the agent's internal reasoning.
-
-## 🛡️ Security
-*   **Local Storage**: Conversations are stored locally as JSON.
-*   **Bridge Security**: Data is passed via standard input/output; no local ports are opened.
-*   **Credential Protection**: All API keys are managed through the ARES `.env` and are never logged or committed.
-
-## 📜 License
-[Your License Choice]
+---
+*Disclaimer: Trading involves significant risk. Start on Testnet.*
